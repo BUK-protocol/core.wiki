@@ -17,8 +17,11 @@ The Core BUK protocol's role is only limited to pre-mint, minting of NFTs, burni
 
 ## Trading of NFTs
 * Once the NFT is created, it can be traded. 
-* The protocol need not facilitate any specific functionality for trading as NFTs can be traded anywhere along with any other NFT or separately on dedicated Room-Night NFT trading portalss
+* The protocol need not facilitate any specific functionality for trading as NFTs can be traded anywhere along with any other NFT or separately on dedicated Room-Night NFT trading portals.
 
 # Check-in
+* The protocol will burn the NFT when the last owner of the NFT uses the check-in feature to consume the room night.
+* If the burn event is not triggered by the user, the NFT will be burnt by the protocol automatically 24 hours past the check-out date.
 
 # Payment
+* Payment will be released to the hotel (wallet address from which NFT was minted) 24 hours after the check-out date.
