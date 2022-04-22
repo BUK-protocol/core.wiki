@@ -1,4 +1,4 @@
-The Core BUK protocol's role is only limited to pre-mint, minting of NFTs, burning NFT and facilitating release of final payments.
+The Core BUK protocol's role is only limited to pre-minting, minting of NFTs, burning NFT and facilitating release of final payments.
 
 # Property registration & pre-mint 
 * In all cases, every unique property will be identified by its unique Wallet address. Even for properties belonging to a chain, each property shall have a separate wallet address.
