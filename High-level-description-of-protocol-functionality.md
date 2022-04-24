@@ -25,3 +25,6 @@ The Core BUK protocol's role is only limited to pre-minting, minting of NFTs, bu
 
 # Payment
 * Payment will be released to the hotel (wallet address from which NFT was minted) 24 hours after the check-out date.
+
+# Pricing
+![image](https://user-images.githubusercontent.com/85921605/164958571-b25726e9-0ae1-416f-aa56-a6ffc998f3f0.png)
